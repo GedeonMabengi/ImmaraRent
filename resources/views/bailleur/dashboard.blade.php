@@ -5,7 +5,7 @@
 @section('title', 'Tableau de bord - Bailleur')
 
 @section('content')
-<div class="min-h-screen bg-gray-50/30 pb-8">
+<div class="imr-dashboard min-h-screen bg-gray-50/30 pb-8">
     {{-- Header avec animation et effet de profondeur --}}
     <div class="relative overflow-hidden mb-8 bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 rounded-b-[40px] shadow-2xl">
         {{-- Éléments décoratifs --}}

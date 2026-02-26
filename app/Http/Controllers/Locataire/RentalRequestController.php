@@ -24,7 +24,7 @@ class RentalRequestController extends Controller
             ->orderBy('created_at', 'desc')
             ->paginate(10);
 
-        return view('locataire.rental-requests.index', compact('requests'));
+        return view('locataire.rentals-request.index', compact('requests'));
     }
 
     public function availableProperties(Request $request)
@@ -54,7 +54,7 @@ class RentalRequestController extends Controller
 
         $propertyTypes = \App\Models\PropertyType::where('is_active', true)->get();
 
-        return view('locataire.rental-requests.available-properties', compact('properties', 'propertyTypes'));
+        return view('locataire.rentals-request.available-properties', compact('properties', 'propertyTypes'));
     }
 
     public function create(Property $property)
@@ -72,7 +72,7 @@ class RentalRequestController extends Controller
                 ->with('error', 'Vous devez avoir un profil locataire pour faire une demande de location.');
         }
 
-        return view('locataire.rental-requests.create', compact('property', 'tenantProfiles'));
+        return view('locataire.rentals-request.create', compact('property', 'tenantProfiles'));
     }
 
     public function store(Request $request, Property $property)

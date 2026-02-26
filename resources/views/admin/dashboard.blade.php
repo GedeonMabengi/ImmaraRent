@@ -3,7 +3,7 @@
 @section('title', 'Dashboard Admin')
 
 @section('content')
-<div class="p-6 space-y-6">
+<div class="imr-dashboard p-6 space-y-6">
 
     {{-- Statistiques --}}
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">

@@ -4,7 +4,7 @@
 @section('title', 'Tableau de bord')
 
 @section('content')
-<div class="space-y-6">
+<div class="imr-dashboard space-y-6">
     {{-- Header --}}
     <div>
         <h1 class="text-2xl font-bold text-gray-800">Tableau de bord</h1>

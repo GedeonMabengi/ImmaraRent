@@ -33,8 +33,12 @@ class AuthController extends Controller
                 return redirect()->intended(route('admin.dashboard'));
             } elseif ($user->isBailleur()) {
                 return redirect()->intended(route('bailleur.dashboard'));
-            } else {
+            } elseif ($user->isLocataire()) {
+                return redirect()->intended(route('locataire.dashboard'));
+            } elseif ($user->isAvocat()) {
                 return redirect()->intended(route('avocat.dashboard'));
+            } else {
+                return redirect()->intended(route('home'));
             }
         }
 
